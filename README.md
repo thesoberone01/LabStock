@@ -15,12 +15,12 @@
 | ۳ | مدل‌سازی نیازمندی‌ها و UML (فصل ۸) | [نمودار Use Case و Activity](docs/03-uml-modeling.md) |
 | ۴ | اصول طراحی نرم‌افزار (فصل ۹) | [تفکیک ماژول‌ها، Cohesion و Coupling](docs/04-design-modules.md) |
 | ۵ | معماری و طراحی لایه‌ای (فصل ۱۰ و ۱۱) | [معماری لایه‌ای و اینترفیس کامپوننت‌ها](docs/05-architecture.md) |
-| ۶ | تضمین کیفیت و بازبینی (فصل ۱۵ و ۱۶) | [چک‌لیست بازبینی کیفیت و ابعاد کیفیت](docs/06-quality-review.md) |
-| ۷ | استراتژی و تکنیک‌های تست (فصل ۱۹ و ۲۰) | [کیس‌های تست جعبه‌سیاه و سناریوهای BVA](docs/07-testing.md) |
-| ۸ | مدیریت پیکربندی و کنترل تغییر (فصل ۲۲) | [فرم درخواست تغییر و گردش‌کار SCM](docs/08-configuration-management.md) |
-| ۹ | مدیریت پروژه و تحلیل ریسک (فصل ۲۴ و ۲۶) | [ریسک‌ها، ماتریس ارزیابی و طرح RMMM](docs/09-risk-management.md) |
-| ۱۰ | تخمین، زمان‌بندی و نگهداری (فصل ۲۵ و ۲۷) | [Story Point، زمان‌بندی و انواع نگهداری](docs/10-estimation-scheduling.md) |
-| ۱۱ | 🎓 ارائه نهایی | [دفترچه کامل مستندات تحلیلی](docs/11-final-booklet.md) |
+| ۷ | تضمین کیفیت و بازبینی (فصل ۱۵ و ۱۶) | [چک‌لیست بازبینی کیفیت و ابعاد کیفیت](docs/06-quality-review.md) |
+| ۸ | استراتژی و تکنیک‌های تست (فصل ۱۹ و ۲۰) | [کیس‌های تست جعبه‌سیاه و سناریوهای BVA](docs/07-testing.md) |
+| ۹ | مدیریت پیکربندی و کنترل تغییر (فصل ۲۲) | [فرم درخواست تغییر و گردش‌کار SCM](docs/08-configuration-management.md) |
+| ۱۰ | مدیریت پروژه و تحلیل ریسک (فصل ۲۴ و ۲۶) | [ریسک‌ها، ماتریس ارزیابی و طرح RMMM](docs/09-risk-management.md) |
+| ۱۱ | تخمین، زمان‌بندی و نگهداری (فصل ۲۵ و ۲۷) | [Story Point، زمان‌بندی و انواع نگهداری](docs/10-estimation-scheduling.md) |
+| ۱۲ | 🎓 ارائه نهایی | [دفترچه کامل مستندات تحلیلی](docs/11-final-booklet.md) |
 
 ## 🗂️ ساختار ریپازیتوری
 
@@ -34,12 +34,12 @@
     ├── 03-uml-modeling.md                 # جلسه ۳
     ├── 04-design-modules.md               # جلسه ۴
     ├── 05-architecture.md                 # جلسه ۵
-    ├── 06-quality-review.md               # جلسه ۶
-    ├── 07-testing.md                      # جلسه ۷
-    ├── 08-configuration-management.md     # جلسه ۸
-    ├── 09-risk-management.md              # جلسه ۹
-    ├── 10-estimation-scheduling.md        # جلسه ۱۰
-    └── 11-final-booklet.md                # جلسه ۱۱
+    ├── 06-quality-review.md               # جلسه ۷
+    ├── 07-testing.md                      # جلسه ۸
+    ├── 08-configuration-management.md     # جلسه ۹
+    ├── 09-risk-management.md              # جلسه ۱۰
+    ├── 10-estimation-scheduling.md        # جلسه ۱۱
+    └── 11-final-booklet.md                # جلسه ۱۲
 ```
 
 ## 🔗 زنجیره ردگیری
